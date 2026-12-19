@@ -1,0 +1,570 @@
+# AI Local Second Brain - Catatan Yusuf
+
+## Tujuan
+
+Membangun AI lokal yang mampu:
+
+- Membaca PDF
+- Memahami diagram
+- Memahami tabel
+- Memahami rumus
+- Menjawab pertanyaan berdasarkan koleksi dokumen pribadi
+- Menjadi "second brain"
+
+Bukan fokus trading atau prediksi dulu.
+
+---
+
+# Konsep Utama
+
+AI modern bukan satu model.
+
+Lebih tepat:
+
+Data
++
+Tools
++
+Model
++
+Workflow
+
+---
+
+# Peran Masing-Masing Komponen
+
+## Qwen-Coder
+
+Peran:
+
+- Coding
+- Refactor
+- Debugging
+- Membuat UI
+- Menulis laporan
+
+Analogi:
+
+Engineer
+
+---
+
+## Qwen2-VL
+
+VL = Vision Language
+
+Peran:
+
+- Membaca gambar
+- Membaca diagram
+- Membaca tabel
+- Membaca PDF scan
+- Membaca rumus
+
+Analogi:
+
+Mata
+
+---
+
+## RAG
+
+Retrieval Augmented Generation
+
+Peran:
+
+- Menyimpan knowledge
+- Mencari informasi
+- Mengingat lokasi dokumen
+
+Analogi:
+
+Perpustakaan
+
+---
+
+## ChromaDB
+
+Peran:
+
+- Menyimpan embedding
+- Menjadi mesin pencari dokumen
+
+Analogi:
+
+Katalog perpustakaan
+
+---
+
+## Nomic Embed
+
+Peran:
+
+- Mengubah dokumen menjadi vector
+
+Analogi:
+
+Pencatat lokasi buku
+
+---
+
+## Ollama
+
+Peran:
+
+- Menjalankan model AI lokal
+
+Analogi:
+
+Mesin
+
+---
+
+## Open WebUI
+
+Peran:
+
+- Interface seperti ChatGPT
+
+Analogi:
+
+Jendela chat
+
+---
+
+## VS Code
+
+Peran:
+
+- Tempat coding
+- Tempat bekerja
+
+Analogi:
+
+Workshop
+
+---
+
+# Vision vs RAG
+
+Vision:
+
+Membaca
+
+Contoh:
+
+- Diagram
+- Rumus
+- Tabel
+- Gambar
+
+---
+
+RAG:
+
+Mengingat dan mencari
+
+Contoh:
+
+"Pembahasan Integral Simpson ada di mana?"
+
+---
+
+Kesimpulan:
+
+Vision ≠ RAG
+
+Vision = memahami
+
+RAG = mengingat
+
+Ideal:
+
+Vision + RAG
+
+---
+
+# Bagaimana PDF Diproses
+
+PDF
+↓
+Qwen2-VL
+↓
+Memahami isi halaman
+↓
+Embedding
+↓
+ChromaDB
+↓
+Qwen
+↓
+Jawaban
+
+---
+
+# Kualitas Sistem Ditentukan Oleh
+
+1. Vision
+2. Embedding
+3. RAG
+4. Qwen
+
+Urutan penting:
+
+Jika Vision salah baca:
+
+Vision
+↓
+Embedding salah
+↓
+RAG salah
+↓
+Qwen salah
+
+Garbage In = Garbage Out
+
+---
+
+# PDF Digital vs PDF Scan
+
+PDF Digital:
+
+Akurasi tinggi
+
+---
+
+PDF Scan:
+
+Perlu:
+
+- OCR
+- Vision
+
+Akurasi tergantung kualitas scan
+
+---
+
+# Excel
+
+## File Excel Asli
+
+.xlsx
+.csv
+
+↓
+
+Python
+
+↓
+
+Qwen-Coder
+
+Tidak perlu Vision
+
+---
+
+## Screenshot Excel
+
+.png
+.jpg
+
+↓
+
+Qwen2-VL
+
+↓
+
+Qwen-Coder
+
+Perlu Vision
+
+---
+
+# Python Sebenarnya Apa?
+
+Python bukan yang "pintar".
+
+Python tugasnya:
+
+- Membaca file
+- Memproses data
+- Menghitung
+- Menjalankan workflow
+
+Analogi:
+
+Kalkulator
+
+---
+
+# Pembagian Peran
+
+Vision
+=
+Mata
+
+RAG
+=
+Memori
+
+Python
+=
+Kalkulator
+
+Qwen
+=
+Analis
+
+Yusuf
+=
+Pengambil Keputusan
+
+---
+
+# Multi-Agent
+
+Agent ≠ Model
+
+Satu model bisa menjadi banyak agent.
+
+Contoh:
+
+Qwen
+
+↓
+
+Bull Agent
+
+Bear Agent
+
+Risk Agent
+
+Judge Agent
+
+Semua masih memakai model yang sama.
+
+---
+
+# Apakah Perlu Banyak Model?
+
+Tidak selalu.
+
+Contoh:
+
+1 Qwen-Coder
+
+↓
+
+Planner
+
+Reviewer
+
+Architect
+
+Coder
+
+Critic
+
+Masih satu model.
+
+---
+
+# Kapan Perlu Banyak Model?
+
+Jika ingin:
+
+Qwen
++
+DeepSeek
++
+Model lain
+
+untuk saling review.
+
+Namun lebih berat.
+
+---
+
+# Untuk Hardware Saat Ini
+
+Spesifikasi:
+
+RTX 3070 8GB
+RAM 32GB
+
+Model yang direkomendasikan:
+
+- Qwen3-Coder
+- Qwen2-VL
+- Nomic Embed
+
+---
+
+# Alur Kerja Ideal
+
+PDF
+↓
+Qwen2-VL
+↓
+Embedding
+↓
+ChromaDB
+↓
+Qwen3-Coder
+↓
+Jawaban
+
+---
+
+# UI dan Ollama
+
+Ollama
+=
+Server AI
+
+Open WebUI
+=
+Frontend
+
+VS Code
+=
+IDE
+
+---
+
+Arsitektur:
+
+Ollama
+
+├─ Open WebUI
+├─ VS Code
+└─ UI Buatan Sendiri
+
+Semua bisa memakai model yang sama.
+
+---
+
+# Apakah Bisa Membuat UI Sendiri?
+
+Bisa.
+
+Contoh:
+
+React
+↓
+Backend Python
+↓
+Ollama
+↓
+Qwen
+
+Tidak wajib memakai Open WebUI.
+
+---
+
+# Apakah Bisa Terhubung ke VS Code?
+
+Bisa.
+
+UI
+
+↓
+
+Folder Project
+
+↓
+
+VS Code
+
+Keduanya membaca file yang sama.
+
+Bahkan progress coding bisa ditampilkan di UI.
+
+---
+
+# Roadmap
+
+Tahap 1
+
+Install:
+
+- Ollama
+- Qwen2-VL
+- Qwen3-Coder
+
+---
+
+Tahap 2
+
+Install:
+
+- Open WebUI
+
+---
+
+Tahap 3
+
+Install:
+
+- Nomic Embed
+- ChromaDB
+
+---
+
+Tahap 4
+
+Bangun:
+
+Second Brain PDF
+
+Fitur:
+
+- Upload PDF
+- Search PDF
+- Chat PDF
+- Ringkasan PDF
+- Perbandingan Dokumen
+
+---
+
+Tahap 5
+
+Bangun UI sendiri
+
+React
++
+Python
++
+Ollama
++
+RAG
+
+---
+
+# Filosofi Akhir
+
+Jangan mencari AI yang paling pintar.
+
+Bangun sistem:
+
+Mata
++
+Memori
++
+Kalkulator
++
+Analis
+
+Karena AI yang kuat biasanya bukan satu model yang hebat.
+
+Tetapi kombinasi:
+
+Vision
++
+RAG
++
+Python
++
+Qwen
+
+yang bekerja bersama-sama.

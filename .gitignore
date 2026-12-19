@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+data/
+/Referensi/
+.DS_Store
+Thumbs.db
+*.sqlite3-journal
