@@ -14,6 +14,14 @@ Second Brain 1.2 adds a research-project workflow and a more immersive local wor
 - Research-specific workspace navigation for Home, Library, Ask Library, Page Builder, and Archive.
 - Local SQLite persistence for projects and archive metadata.
 
+### Screenshots
+
+![Second Brain 1.2 welcome](Screenshot/second-brain-1.2-welcome.png)
+
+![Second Brain 1.2 research hub](Screenshot/second-brain-1.2-research-hub.png)
+
+![Second Brain 1.2 workspace](Screenshot/second-brain-1.2-workspace.png)
+
 The existing 1.x features remain: local PDF/document import, source-grounded Q&A, bibliometric views, page-aware drafting, Ollama integration, and DOCX export.
 
 Second Brain brings a personal paper library, source-grounded Q&A, lightweight bibliometrics, and an editable manuscript workspace together in one Python app. It runs with models served by the user's own Ollama installation.
