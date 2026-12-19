@@ -9,3 +9,8 @@ data/
 .DS_Store
 Thumbs.db
 *.sqlite3-journal
+.agents/
+.github/agents/
+.github/hooks/
+.github/skills/
+skills-lock.json
